@@ -24,7 +24,7 @@ function AdminDashboard() {
     const token = localStorage.getItem("token");
 
     const response = await axios.get(
-      "http://localhost:5000/api/admin/users",
+      "http://https://jobconnect-backend-62w0.onrender.com/api/admin/users",
       {
         headers: {
           Authorization: `Bearer ${token}`,
@@ -53,7 +53,7 @@ function AdminDashboard() {
     const fetchStats = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:5000/api/admin/dashboard-stats",
+          "http://https://jobconnect-backend-62w0.onrender.com/api/admin/dashboard-stats",
           { headers }
         );
 
@@ -106,7 +106,7 @@ function AdminDashboard() {
       const token = localStorage.getItem("token");
 
       const response = await axios.patch(
-        `http://localhost:5000/api/admin/users/${user._id}/status`,
+        `http://https://jobconnect-backend-62w0.onrender.com/api/admin/users/${user._id}/status`,
         { isActive: newStatus },
         {
           headers: {

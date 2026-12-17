@@ -140,7 +140,7 @@ node server.js
 
 Backend runs at:
 
-http://localhost:5000
+http://https://jobconnect-backend-62w0.onrender.com
 
 Step 5: Install Frontend Dependencies
 

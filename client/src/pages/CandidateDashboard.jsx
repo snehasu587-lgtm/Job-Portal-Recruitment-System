@@ -15,9 +15,9 @@ import {
   FaVideo,
 } from "react-icons/fa";
 
-const JOB_API = "http://localhost:5000/api/jobs";
-const APPLICATION_API = "http://localhost:5000/api/applications";
-const PROFILE_API = "http://localhost:5000/api/auth/profile";
+const JOB_API = "http://https://jobconnect-backend-62w0.onrender.com/api/jobs";
+const APPLICATION_API = "http://https://jobconnect-backend-62w0.onrender.com/api/applications";
+const PROFILE_API = "http://https://jobconnect-backend-62w0.onrender.com/api/auth/profile";
 
 function CandidateDashboard() {
   const navigate = useNavigate();
