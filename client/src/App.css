@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #ffffff;
+  color: #202b45;
+}
+
+.logo {
+  font-size: 28px !important;
+  font-weight: 800;
+  color: #172554 !important;
+}
+
+.logo span {
+  color: #4169e1;
+}
+
+.nav-link {
+  font-weight: 600;
+  margin: 0 10px;
+  color: #334155 !important;
+}
+
+.nav-link:hover {
+  color: #4169e1 !important;
+}
+
+.btn-primary {
+  background: #4169e1 !important;
+  border-color: #4169e1 !important;
+}
+
+.btn-primary:hover {
+  background: #254bc4 !important;
+}
+
+.hero-section {
+  background: linear-gradient(120deg, #eef3ff, #f8faff);
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+.hero-tag {
+  color: #4169e1;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-section h1 {
+  font-size: 55px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #172554;
+}
+
+.hero-section h1 span {
+  color: #4169e1;
+}
+
+.hero-description {
+  font-size: 17px;
+  color: #64748b;
+  line-height: 1.8;
+  margin: 25px 0;
+  max-width: 550px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  gap: 10px;
+}
+
+.search-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  flex: 1;
+  color: #4169e1;
+}
+
+.search-input input {
+  border: none;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+  font-size: 14px;
+}
+
+.search-button {
+  padding: 13px 20px !important;
+  white-space: nowrap;
+}
+
+.hero-image {
+  background: #4169e1;
+  color: white;
+  padding: 80px 20px;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(65, 105, 225, 0.2);
+}
+
+.hero-image svg {
+  font-size: 100px;
+  margin-bottom: 25px;
+}
+
+.hero-image h3 {
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.hero-image p {
+  margin-top: 15px;
+  color: #e0e7ff;
+}
+
+.stats-section {
+  padding: 60px 0;
+}
+
+.stat-item {
+  padding: 20px;
+}
+
+.stat-item svg {
+  font-size: 35px;
+  color: #4169e1;
+  margin-bottom: 15px;
+}
+
+.stat-item h3 {
+  font-size: 30px;
+  font-weight: 800;
+  color: #172554;
+}
+
+.stat-item p {
+  color: #64748b;
+}
+
+.jobs-section {
+  padding: 70px 12px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.section-tag {
+  color: #4169e1;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #172554;
+}
+
+.section-heading p {
+  color: #64748b;
+}
+
+.view-all {
+  text-decoration: none;
+  color: #4169e1;
+  font-weight: 700;
+}
+
+.job-card {
+  background: white;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.job-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  border-color: #4169e1;
+}
+
+.job-icon {
+  width: 55px;
+  height: 55px;
+  background: #eef3ff;
+  color: #4169e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.job-card h4 {
+  font-weight: 700;
+  color: #172554;
+}
+
+.company-name {
+  color: #64748b;
+  margin: 10px 0 20px;
+}
+
+.job-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.job-details svg {
+  color: #4169e1;
+}
+
+.job-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 20px;
+}
+
+.job-footer strong {
+  color: #172554;
+}
+
+.footer {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.footer h3 {
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 60px 0;
+  }
+
+  .hero-section h1 {
+    font-size: 38px;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-image {
+    margin-top: 40px;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .job-footer {
+    flex-wrap: wrap;
+  }
+}
