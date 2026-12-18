@@ -15,7 +15,7 @@ import {
   FaArrowRight,
 } from "react-icons/fa";
 import "./App.css";
-const API = "http://https://jobconnect-backend-62w0.onrender.com/api/jobs";
+const API = "https://jobconnect-backend-62w0.onrender.com/api/jobs";
 function Home() {
   const [jobTitle, setJobTitle] = useState("");
   const [location, setLocation] = useState("");

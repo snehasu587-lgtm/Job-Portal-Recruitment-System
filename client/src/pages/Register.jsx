@@ -55,7 +55,7 @@ function Register() {
 
     try {
       const response = await axios.post(
-        "http://https://jobconnect-backend-62w0.onrender.com/api/auth/register",
+        "https://jobconnect-backend-62w0.onrender.com/api/auth/register",
         {
           ...formData,
           name: formData.name.trim(),

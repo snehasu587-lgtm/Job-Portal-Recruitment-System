@@ -30,7 +30,7 @@ function Login() {
 
     try {
       const response = await axios.post(
-        "http://https://jobconnect-backend-62w0.onrender.com/api/auth/login",
+        "https://jobconnect-backend-62w0.onrender.com/api/auth/login",
         formData
       );
 
